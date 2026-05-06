@@ -1,0 +1,1142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>friends of steph · an invitation</title>
+<meta name="description" content="A private dinner for the friends of steph. Next week. Food's on the house. Steph picks the spot.">
+<meta property="og:title" content="friends of steph">
+<meta property="og:description" content="next week. dinner. steph picks where we go. you rsvp.">
+<meta property="og:image" content="/assets/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg0: #fff6ec;
+  --bg1: #fffaf3;
+  --ink0: #1a1a1a;
+  --ink1: #3c3b3a;
+  --ink-mute: #817d79;
+  --line: #ddd5cd;
+  --line-strong: #bab4ad;
+  --accent: #ff5e8a;
+  --accent-soft: #ffb9c5;
+  --accent-deep: #d8456e;
+  --display: 'Fraunces', 'Times New Roman', serif;
+  --body: 'Inter', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg0);
+  color: var(--ink0);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  position: relative;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/></svg>");
+  opacity: .035;
+  mix-blend-mode: multiply;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+button { font: inherit; cursor: pointer; }
+input, textarea, select { font: inherit; }
+
+.container {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+  padding: 0 max(20px, env(safe-area-inset-left));
+  padding-right: max(20px, env(safe-area-inset-right));
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  margin: 0 0 16px;
+}
+
+/* ---------- NAV ---------- */
+nav.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 0 0;
+}
+nav.top .brand {
+  font-family: var(--display);
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+nav.top .brand span.dot {
+  color: var(--accent);
+  margin: 0 4px;
+}
+nav.top .links {
+  display: flex;
+  gap: 22px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+nav.top .links a {
+  text-decoration: none;
+  color: var(--ink1);
+  transition: color .2s;
+}
+nav.top .links a:hover { color: var(--accent); }
+@media (max-width: 640px) {
+  nav.top .links { display: none; }
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  padding: 60px 0 80px;
+  position: relative;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+@media (max-width: 880px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+}
+.hero h1 {
+  font-family: var(--display);
+  font-weight: 300;
+  font-size: clamp(48px, 8.4vw, 112px);
+  line-height: 0.95;
+  letter-spacing: -0.025em;
+  margin: 18px 0 26px;
+  color: var(--ink0);
+}
+.hero h1 em {
+  font-style: italic;
+  color: var(--accent-deep);
+  font-weight: 400;
+}
+.hero .lede {
+  font-family: var(--display);
+  font-size: clamp(18px, 1.9vw, 22px);
+  line-height: 1.45;
+  font-weight: 400;
+  color: var(--ink1);
+  margin: 0 0 32px;
+  max-width: 44ch;
+}
+.cta-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 22px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  border: 1.5px solid var(--ink0);
+  background: var(--ink0);
+  color: var(--bg0);
+  transition: all .2s;
+  min-height: 44px;
+}
+.btn:hover { background: var(--accent); border-color: var(--accent); color: var(--bg0); }
+.btn.ghost {
+  background: transparent;
+  color: var(--ink0);
+  border-color: var(--ink0);
+}
+.btn.ghost:hover { background: var(--ink0); color: var(--bg0); }
+.btn.pink {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg0);
+}
+.btn.pink:hover { background: var(--accent-deep); border-color: var(--accent-deep); }
+
+.hero-image {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 28px 60px -28px rgba(26,26,26,.28);
+  aspect-ratio: 4 / 3;
+}
+.hero-image img { width: 100%; height: 100%; object-fit: cover; }
+.hero-image::after {
+  content: "✿";
+  position: absolute;
+  bottom: 16px; right: 18px;
+  font-size: 28px;
+  color: var(--accent);
+  text-shadow: 0 2px 8px rgba(0,0,0,.2);
+}
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  padding: 28px 0 0;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--ink-mute);
+  letter-spacing: .04em;
+}
+.hero-meta span strong {
+  display: block;
+  color: var(--ink0);
+  font-weight: 500;
+  font-family: var(--body);
+  font-size: 15px;
+  letter-spacing: 0;
+  margin-top: 2px;
+}
+
+/* ---------- SECTIONS ---------- */
+section.composed {
+  padding: 76px 0;
+  border-top: 1px solid var(--line);
+  position: relative;
+}
+section.composed h2 {
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(34px, 4.8vw, 56px);
+  line-height: 1.05;
+  letter-spacing: -0.018em;
+  margin: 0 0 22px;
+  color: var(--ink0);
+  max-width: 18ch;
+}
+section.composed .body-copy {
+  font-family: var(--display);
+  font-size: clamp(18px, 1.6vw, 21px);
+  line-height: 1.55;
+  font-weight: 400;
+  color: var(--ink1);
+  max-width: 60ch;
+}
+.composed-narrative-quote .body-copy::first-letter {
+  font-family: var(--display);
+  font-size: 4.2em;
+  float: left;
+  line-height: .85;
+  padding: 8px 12px 0 0;
+  color: var(--accent);
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* ---------- VENUE ---------- */
+.venue-wrap {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 48px;
+  align-items: start;
+}
+@media (max-width: 880px) {
+  .venue-wrap { grid-template-columns: 1fr; gap: 28px; }
+}
+
+.venue-card {
+  background: var(--bg1);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 28px;
+  position: relative;
+}
+.venue-card.locked {
+  border: 1.5px solid var(--accent);
+  background: linear-gradient(180deg, #fff5ec 0%, #ffe9ed 100%);
+}
+.venue-card .lock-badge {
+  display: none;
+  position: absolute; top: 18px; right: 18px;
+  background: var(--accent);
+  color: white;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  padding: 5px 10px;
+  border-radius: 999px;
+}
+.venue-card.locked .lock-badge { display: inline-block; }
+
+.venue-name {
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.15;
+  margin: 0 0 6px;
+}
+.venue-empty .venue-name { color: var(--ink-mute); }
+.venue-address {
+  font-family: var(--body);
+  font-size: 15px;
+  color: var(--ink1);
+  margin: 0 0 16px;
+}
+.venue-meta {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+}
+.venue-meta a {
+  color: var(--accent-deep);
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent-soft);
+}
+
+.steph-controls {
+  background: var(--bg1);
+  border: 1px dashed var(--line-strong);
+  border-radius: 16px;
+  padding: 24px;
+}
+.steph-controls .label {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  display: block;
+  margin: 12px 0 8px;
+}
+.steph-controls .label:first-child { margin-top: 0; }
+.steph-controls input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg0);
+  color: var(--ink0);
+  font-family: var(--body);
+  font-size: 15px;
+  outline: none;
+  transition: border-color .15s;
+}
+.steph-controls input:focus { border-color: var(--accent); }
+
+.places-suggest {
+  position: relative;
+}
+.places-list {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0; right: 0;
+  background: var(--bg1);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 4px;
+  max-height: 260px;
+  overflow-y: auto;
+  z-index: 10;
+  box-shadow: 0 10px 28px -10px rgba(26,26,26,.18);
+  display: none;
+}
+.places-list.open { display: block; }
+.places-list li {
+  padding: 10px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1.35;
+}
+.places-list li:hover { background: var(--accent-soft); }
+.places-list li small {
+  display: block;
+  color: var(--ink-mute);
+  font-size: 12px;
+  margin-top: 2px;
+}
+.steph-controls .row {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+.helper {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .04em;
+  color: var(--ink-mute);
+  margin: 14px 0 0;
+}
+.toast {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-family: var(--mono);
+  display: none;
+}
+.toast.error {
+  display: block;
+  background: #ffe5ea; color: #a01a3a; border: 1px solid #ffc4cf;
+}
+.toast.ok {
+  display: block;
+  background: #eaf6e6; color: #2c5b22; border: 1px solid #c4e3b8;
+}
+
+/* ---------- GALLERY ---------- */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 8px;
+}
+@media (max-width: 720px) {
+  .gallery-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 480px) {
+  .gallery-grid { grid-template-columns: 1fr; }
+}
+.jelly-card {
+  background: var(--bg1);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  transition: transform .25s, box-shadow .25s;
+}
+.jelly-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 38px -22px rgba(26,26,26,.32);
+}
+.jelly-thumb {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: var(--bg0);
+  position: relative;
+}
+.jelly-thumb img {
+  width: 100%; height: 100%; object-fit: cover;
+}
+.jelly-thumb::after {
+  content: "▶";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(26,26,26,.0);
+  color: white;
+  font-size: 28px;
+  text-shadow: 0 2px 8px rgba(0,0,0,.4);
+  opacity: 0;
+  transition: opacity .25s, background .25s;
+}
+.jelly-card:hover .jelly-thumb::after { opacity: 1; background: rgba(26,26,26,.18); }
+.jelly-meta {
+  padding: 14px 16px 18px;
+  display: flex; flex-direction: column; gap: 4px;
+}
+.jelly-meta .creator {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+}
+.jelly-meta .title {
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.3;
+  color: var(--ink0);
+}
+
+.steph-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 26px;
+  padding-top: 22px;
+  border-top: 1px dashed var(--line-strong);
+}
+.steph-avatar {
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  overflow: hidden;
+}
+.steph-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.steph-row .who {
+  font-family: var(--display);
+  font-size: 15px;
+  font-style: italic;
+}
+.steph-row .who strong { font-style: normal; font-weight: 600; color: var(--accent-deep); }
+.steph-row .who small { display: block; font-family: var(--mono); font-size: 10.5px; color: var(--ink-mute); letter-spacing: .14em; text-transform: uppercase; font-style: normal; margin-top: 2px; }
+
+/* ---------- EVENT-LISTING ---------- */
+.event-list {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 0;
+  border-top: 1px solid var(--line);
+  margin-top: 14px;
+}
+.event-list > div {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+.event-list .lbl {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+}
+.event-list .val {
+  font-family: var(--display);
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--ink0);
+}
+@media (max-width: 640px) {
+  .event-list { grid-template-columns: 1fr; }
+  .event-list > div { padding: 14px 0; }
+  .event-list .lbl { padding-bottom: 4px; border-bottom: none; }
+  .event-list .val { padding-top: 0; }
+}
+
+/* ---------- RSVP FORM ---------- */
+.rsvp-grid {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 48px;
+}
+@media (max-width: 880px) {
+  .rsvp-grid { grid-template-columns: 1fr; gap: 32px; }
+}
+form.rsvp {
+  background: var(--bg1);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 30px;
+}
+form.rsvp .field { margin-bottom: 18px; }
+form.rsvp label {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  display: block;
+  margin-bottom: 6px;
+}
+form.rsvp input[type="text"], form.rsvp textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg0);
+  color: var(--ink0);
+  font-family: var(--body);
+  font-size: 15px;
+  outline: none;
+  transition: border-color .15s;
+  font-family: var(--body);
+}
+form.rsvp input[type="text"]:focus, form.rsvp textarea:focus { border-color: var(--accent); }
+form.rsvp textarea { min-height: 78px; resize: vertical; }
+form.rsvp .toggle {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+form.rsvp .toggle button {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--bg0);
+  color: var(--ink1);
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  transition: all .15s;
+  min-height: 44px;
+}
+form.rsvp .toggle button.on {
+  background: var(--ink0);
+  color: var(--bg0);
+  border-color: var(--ink0);
+}
+
+.guest-list {
+  border-left: 1px dashed var(--line-strong);
+  padding-left: 32px;
+}
+@media (max-width: 880px) {
+  .guest-list { border-left: none; padding-left: 0; border-top: 1px dashed var(--line-strong); padding-top: 24px; }
+}
+.guest-list h3 {
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 22px;
+  margin: 0 0 6px;
+}
+.guest-list .count {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  margin: 0 0 18px;
+}
+.guest-list ul {
+  list-style: none;
+  margin: 0; padding: 0;
+}
+.guest-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+}
+.guest-list li .nm {
+  font-family: var(--display);
+  font-size: 17px;
+  font-style: italic;
+  color: var(--ink0);
+}
+.guest-list li .pls {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+  white-space: nowrap;
+}
+.guest-list li .diet {
+  font-family: var(--body);
+  font-size: 13px;
+  color: var(--ink-mute);
+  flex-basis: 100%;
+  margin-top: 4px;
+}
+.guest-list .empty {
+  font-family: var(--display);
+  font-style: italic;
+  color: var(--ink-mute);
+  font-size: 17px;
+}
+
+/* ---------- CTA BAND ---------- */
+.cta-band {
+  text-align: center;
+  padding: 90px 0 100px;
+  border-top: 1px solid var(--line);
+}
+.cta-band h2 {
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(34px, 5vw, 60px);
+  line-height: 1.05;
+  margin: 0 auto 18px;
+  max-width: 22ch;
+  color: var(--ink0);
+}
+.cta-band p {
+  font-family: var(--display);
+  color: var(--ink1);
+  font-size: clamp(17px, 1.6vw, 20px);
+  margin: 0 auto 30px;
+  max-width: 50ch;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  border-top: 1px solid var(--line);
+  padding: 30px 0 60px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+footer a {
+  color: var(--ink1);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+}
+footer a:hover { color: var(--accent-deep); border-color: var(--accent); }
+
+/* drifting jellyfish margin motif */
+.drift {
+  position: absolute;
+  font-size: 20px;
+  color: var(--accent-soft);
+  pointer-events: none;
+  user-select: none;
+  animation: drift 14s ease-in-out infinite;
+}
+.drift.d1 { top: 12%; left: -10px; animation-delay: 0s; }
+.drift.d2 { bottom: 18%; right: -6px; animation-delay: 5s; color: var(--accent); }
+.drift.d3 { top: 60%; left: 4px; animation-delay: 9s; }
+@keyframes drift {
+  0%, 100% { transform: translateY(0) rotate(-5deg); opacity: .55; }
+  50% { transform: translateY(-22px) rotate(8deg); opacity: .85; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .drift { animation: none; }
+}
+
+@media (max-width: 880px) {
+  .hero { padding: 36px 0 60px; }
+  section.composed { padding: 56px 0; }
+}
+</style>
+</head>
+<body>
+
+<nav class="top container">
+  <div class="brand">friends <span class="dot">✿</span> of steph</div>
+  <div class="links">
+    <a href="#venue">venue</a>
+    <a href="#jellies">stuff steph likes</a>
+    <a href="#what">what to expect</a>
+    <a href="#rsvp">rsvp</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">an invitation · next week</p>
+        <h1>friends of <em>steph</em></h1>
+        <p class="lede">one night. one table. one steph. all the friends she has the patience for. dinner is on the house. steph picks the spot — and reserves the right to change her mind right up until she doesn't.</p>
+        <div class="cta-row">
+          <a class="btn pink" href="#rsvp">RSVP</a>
+          <a class="btn ghost" href="#venue">where are we going?</a>
+        </div>
+        <div class="hero-meta">
+          <span>when<strong id="meta-when">next week · TBD</strong></span>
+          <span>where<strong id="meta-where">steph picks ↓</strong></span>
+          <span>cover<strong>nothing. eat freely.</strong></span>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="/assets/hero.jpg" alt="overhead view of a long candle-lit dinner table set with mismatched ceramic plates, citrus peels and a single pink peony">
+      </div>
+    </div>
+  </div>
+  <span class="drift d1">✿</span>
+</section>
+
+<section class="composed composed-narrative-quote" id="premise">
+  <div class="container">
+    <p class="eyebrow">the premise</p>
+    <h2>one night. one table. one steph.</h2>
+    <p class="body-copy">all friends of steph are invited. dinner's covered. steph chooses where we go — and she gets to change her mind right up until she doesn't. show up hungry. be on time-ish. bring stories.</p>
+  </div>
+  <span class="drift d2">✿</span>
+</section>
+
+<section class="composed composed-manifesto" id="venue">
+  <div class="container">
+    <p class="eyebrow">steph's pick</p>
+    <h2>the venue</h2>
+    <div class="venue-wrap">
+      <div id="venue-card" class="venue-card venue-empty">
+        <span class="lock-badge">locked in</span>
+        <div class="venue-name" id="v-name">awaiting steph…</div>
+        <div class="venue-address" id="v-address">she's deciding. type in the box →</div>
+        <div class="venue-meta" id="v-meta"></div>
+      </div>
+      <div class="steph-controls" aria-label="venue picker for steph">
+        <span class="label">type a place — google-style</span>
+        <div class="places-suggest">
+          <input type="text" id="placeInput" autocomplete="off" placeholder="a restaurant, a city, a coordinate…">
+          <ul id="placesList" class="places-list" role="listbox"></ul>
+        </div>
+        <span class="label">steph passcode</span>
+        <input type="text" id="stephPasscode" placeholder="only steph knows this">
+        <div class="row">
+          <button class="btn pink" id="setVenueBtn" type="button">set venue</button>
+          <button class="btn ghost" id="lockVenueBtn" type="button" disabled>lock it in</button>
+        </div>
+        <p class="helper">type to search, click a result, then save with your passcode. you can change your mind. when it feels right, lock it in.</p>
+        <div class="toast" id="venueToast"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="composed composed-gallery" id="jellies">
+  <div class="container">
+    <p class="eyebrow">jellies from @13</p>
+    <h2>a few things steph likes.</h2>
+    <p class="body-copy" style="margin-bottom:34px">pulled live from her jellyjelly. tap one. she's been busy.</p>
+    <div class="gallery-grid" id="jellyGrid">
+      <!-- injected by jelliesData -->
+    </div>
+    <div class="steph-row">
+      <div class="steph-avatar">
+        <img id="stephPfp" src="" alt="steph chan">
+      </div>
+      <div class="who">that's <strong>steph chan</strong> — aka <em>@13</em><small>guest of honor</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="composed composed-event-listing" id="what">
+  <div class="container">
+    <p class="eyebrow">the rundown</p>
+    <h2>what to expect.</h2>
+    <div class="event-list">
+      <div class="lbl">arrive</div><div class="val">on time-ish — say 10 minutes after steph</div>
+      <div class="lbl">order</div><div class="val">whatever steph orders. that's the rule.</div>
+      <div class="lbl">eat</div><div class="val">all of it. food is on the house.</div>
+      <div class="lbl">linger</div><div class="val">as long as the restaurant lets us.</div>
+      <div class="lbl">leave</div><div class="val">together. or in pairs. or one at a time. up to you.</div>
+    </div>
+  </div>
+</section>
+
+<section class="composed composed-contact-card" id="rsvp">
+  <div class="container">
+    <p class="eyebrow">rsvp</p>
+    <h2>are you in?</h2>
+    <p class="body-copy" style="margin-bottom:34px">name. plus-one yes/no. one dietary note. that's it. submissions append to a github gist as JSON — one entry per friend.</p>
+    <div class="rsvp-grid">
+      <form class="rsvp" id="rsvpForm">
+        <div class="field">
+          <label for="r-name">your name</label>
+          <input type="text" id="r-name" name="name" maxlength="80" required placeholder="how steph knows you">
+        </div>
+        <div class="field">
+          <label>plus-one?</label>
+          <div class="toggle" role="group" aria-label="plus one">
+            <button type="button" class="po on" data-val="false">just me</button>
+            <button type="button" class="po" data-val="true">+1</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="r-diet">dietary note (optional)</label>
+          <textarea id="r-diet" name="dietary" maxlength="200" placeholder="vegetarian, allergies, etc."></textarea>
+        </div>
+        <button class="btn pink" type="submit" id="rsvpSubmit" style="width:100%">send rsvp</button>
+        <div class="toast" id="rsvpToast"></div>
+      </form>
+      <div class="guest-list" aria-live="polite">
+        <h3 id="guestTitle">who's coming</h3>
+        <p class="count" id="guestCount">loading…</p>
+        <ul id="guestList"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container">
+    <h2>see you next week, friend of <em>steph</em>.</h2>
+    <p>rsvp closes when steph says it does.</p>
+    <a class="btn pink" href="#rsvp">save your seat</a>
+  </div>
+  <span class="drift d3">✿</span>
+</section>
+
+<footer class="container">
+  <div>made with care · for friends of @13</div>
+  <div><a id="gistLink" href="" target="_blank" rel="noopener">live rsvp gist ↗</a></div>
+</footer>
+
+<a href="https://jelly-claw.com" target="_blank" rel="noopener" style="position:fixed;bottom:14px;right:14px;display:inline-flex;align-items:center;gap:6px;padding:6px 12px 6px 8px;background:rgba(19,19,19,.8);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.08);border-radius:999px;color:#cbc7c0;font:11px/1 'Inter',sans-serif;letter-spacing:.16em;text-decoration:none;text-transform:uppercase;z-index:9999">
+  <img src="/favicon.svg" width="20" height="20" alt=""><span>genie</span>
+</a>
+
+<script>
+// ----- data injected at deploy time -----
+const STEPH = {
+  username: '13',
+  full_name: 'steph chan',
+  pfp_url: 'https://cbtzdoasmkbbiwnyoxvz.supabase.co/storage/v1/object/public/avatars/5EE36F36-D837-400E-93FE-BCF5C3808C9B.jpg'
+};
+const JELLIES = [{"id": "01KNAJ0TDM756VCMH2YHQVSS1C", "title": "Lost in a Maze: Seeking Assistance", "summary": "We're lost in a maze, someone help us out!", "thumbnail": "https://dist.jellyjelly.com/01KNAJ0TDM756VCMH2YHQVSS1C/thumbnail.jpeg?Expires=1778183758&Signature=J1i6OOwHhD2v~H~cpyYKlMobwtsfzze75N8qEOqnEF1auRelRJagPfO-rks4BNWXWxtX1q3kt~NeMgAtnRn-fbLrw8uY4k-gv73XIAjSLy~jgbMfu7AjDS7StKLmCajBI3w-Cbm5UrqsLD6NnwPP2T1-DxyumJuwHqMbXaIf~hsQzACZP2XSX7UjdQFIIbV1Ruogphm3ZjV82oUn~TFw95lxppNwjURiRrj5mv9BNPpwAbXGCeg~~Kal6myDvUB0NFMPxmlPFFsQb5F1-CaJ2Q~uDCGhKVgdKzosAW51XNbBiXIBvsKFTiBKN1i1uBLr4ooEN2quiJZDH2P98kxD7g__&Key-Pair-Id=K2R7NNZYWDA6JH", "watch_url": "https://jellyjelly.com/watch/01KNAJ0TDM756VCMH2YHQVSS1C"}, {"id": "01K99ZCVA3GSHXRM7HRFHRSMQW", "title": "Jelly Jelly Popularity Discussed, Featuring Viral TikTok Star Jake", "summary": "The transcript involves a conversation about \"jelly jelly\" and mentions its popularity and activity, highlighted by a reference to Jake, described as the most viral man on TikTok. Another participant, Steph, is asked about something previously mentioned, though the details of Steph's topic are not provided.", "thumbnail": "https://dist.jellyjelly.com/01K99ZCVA3GSHXRM7HRFHRSMQW/thumbnail.jpeg?Expires=1778183775&Signature=WSibJ9VI~Vw~qJ0iC4iiB9L87YlRndgwhzFpfRCdqHnBJKZHWoz4XYi1QoWZujjmpFN4fTE2yE1Nm34y8lKteZXiBt18uLzsWBOTWt8uCPoqAG96-~f7PxcvobCwF6zpUrrvP94cCrY5EAY3xFPpI4rbN4k5d7NhZ42n4CiPBTlx5hZngzh1FXop5dL9WiYnnEzfLiADcvhtNodzqiLaKUpaSG8ohQE7DqDP4RrpR0Tod95vD9vW8QsAGFFUS0ZhwW9i18DjDz1pNRouJIOYsFleRpgDnCbugKAz-8b9bXHjqhchrOmJplBvPiZKM4c3b-vQ1H7riv7qUWICr8A~kQ__&Key-Pair-Id=K2R7NNZYWDA6JH", "watch_url": "https://jellyjelly.com/watch/01K99ZCVA3GSHXRM7HRFHRSMQW"}, {"id": "01K7AJSGZ4456837PYN63XTEN4", "title": "Confusion Surrounding the Meaning of \"Jelly Jelly\"", "summary": "The conversation, lacking clear context, revolves around the phrase \"jelly jelly.\" One participant expresses a strong feeling likened to \"seven fucking jelly jelly\" and seems to imply the other enjoys this state or concept, though what \"jelly jelly\" specifically refers to remains unclear. The exchange ends with confusion about comprehension of the term \"jelly jelly.\"", "thumbnail": "https://dist.jellyjelly.com/01K7AJSGZ4456837PYN63XTEN4/thumbnail.jpeg?Expires=1778183775&Signature=nza882nsiKadmJSTjTpXGnfYDF7HCMU7bhcOfSo~HAZwOvfMxN2RzjsF6CFDxMWN8wgghqQiXckZVQXMqt0zhIQncZ7GYg~PVkLg-pO1BjxGo0SsQzUjJh0Pd01qwNxsLuaGaLCah~Iajsk2v89h6iPrF9O6V50q2VzZ4gyxZedUVMuSF0yUzUUd1g-I13cl-3FvCCak8W8uEtzKGQ2fcsaUtVCWTXrUBc1yEqPIPoCZs2GZn17qSvcinL2TfuG2nuwHi1b7nl2e-IA-6CqDvgmDdOTU6~wmTOhEoMVWCS5~bRgVC9ZVTzLkZfC-r4zFLYavgOuMg~rK5qECv3LaTg__&Key-Pair-Id=K2R7NNZYWDA6JH", "watch_url": "https://jellyjelly.com/watch/01K7AJSGZ4456837PYN63XTEN4"}];
+const GIST_URL = 'https://gist.github.com/gtrush03/24c2dbbf77a9c80cbcbd1980ccd94ae3';
+
+// ----- render steph + jellies -----
+document.getElementById('stephPfp').src = STEPH.pfp_url;
+document.getElementById('gistLink').href = GIST_URL;
+
+const grid = document.getElementById('jellyGrid');
+JELLIES.forEach(j => {
+  const a = document.createElement('a');
+  a.className = 'jelly-card';
+  a.href = j.watch_url;
+  a.target = '_blank';
+  a.rel = 'noopener';
+  a.innerHTML = `
+    <div class="jelly-thumb">${j.thumbnail ? `<img src="${j.thumbnail}" alt="${j.title.replace(/"/g,'&quot;')}" loading="lazy">` : ''}</div>
+    <div class="jelly-meta">
+      <span class="creator">@${STEPH.username}</span>
+      <span class="title">${j.title}</span>
+    </div>`;
+  grid.appendChild(a);
+});
+
+// ----- venue picker (Nominatim free) -----
+const placeInput = document.getElementById('placeInput');
+const placesList = document.getElementById('placesList');
+const stephPasscode = document.getElementById('stephPasscode');
+const setVenueBtn = document.getElementById('setVenueBtn');
+const lockVenueBtn = document.getElementById('lockVenueBtn');
+const venueToast = document.getElementById('venueToast');
+const venueCard = document.getElementById('venue-card');
+const vName = document.getElementById('v-name');
+const vAddress = document.getElementById('v-address');
+const vMeta = document.getElementById('v-meta');
+const metaWhere = document.getElementById('meta-where');
+
+let pendingVenue = null;
+let activeVenue = null;
+let searchTimer = null;
+
+function showToast(el, msg, ok) {
+  el.textContent = msg;
+  el.className = 'toast ' + (ok ? 'ok' : 'error');
+  setTimeout(() => { el.className = 'toast'; }, 4000);
+}
+
+async function searchPlaces(q) {
+  const url = 'https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=6&q=' + encodeURIComponent(q);
+  try {
+    const r = await fetch(url, { headers: { 'Accept': 'application/json' } });
+    if (!r.ok) return [];
+    return await r.json();
+  } catch { return []; }
+}
+
+function renderPlaces(items) {
+  placesList.innerHTML = '';
+  if (!items.length) { placesList.classList.remove('open'); return; }
+  items.forEach(it => {
+    const li = document.createElement('li');
+    const name = (it.name && it.name.trim()) || (it.display_name || '').split(',')[0];
+    li.innerHTML = `<strong>${name || 'unnamed place'}</strong><small>${it.display_name || ''}</small>`;
+    li.addEventListener('click', () => {
+      pendingVenue = {
+        name: name || it.display_name.split(',')[0],
+        address: it.display_name,
+        lat: parseFloat(it.lat),
+        lng: parseFloat(it.lon),
+        place_id: 'osm:' + it.osm_type + ':' + it.osm_id
+      };
+      placeInput.value = pendingVenue.name + ' — ' + pendingVenue.address.split(',').slice(0, 2).join(',');
+      placesList.classList.remove('open');
+      lockVenueBtn.disabled = false;
+    });
+    placesList.appendChild(li);
+  });
+  placesList.classList.add('open');
+}
+
+placeInput.addEventListener('input', () => {
+  const q = placeInput.value.trim();
+  pendingVenue = null;
+  lockVenueBtn.disabled = true;
+  clearTimeout(searchTimer);
+  if (q.length < 3) { placesList.classList.remove('open'); return; }
+  searchTimer = setTimeout(async () => {
+    const items = await searchPlaces(q);
+    renderPlaces(items);
+  }, 350);
+});
+document.addEventListener('click', (e) => {
+  if (!e.target.closest('.places-suggest')) placesList.classList.remove('open');
+});
+
+async function postVenue(locked) {
+  // If no pendingVenue yet, allow free-text
+  if (!pendingVenue) {
+    const v = placeInput.value.trim();
+    if (!v) { showToast(venueToast, 'type a place first.', false); return; }
+    pendingVenue = { name: v, address: v, lat: null, lng: null, place_id: '' };
+  }
+  const passcode = stephPasscode.value.trim();
+  if (!passcode) { showToast(venueToast, 'steph passcode required (only steph knows it).', false); return; }
+  const body = { ...pendingVenue, locked: !!locked, passcode };
+  setVenueBtn.disabled = true;
+  lockVenueBtn.disabled = true;
+  try {
+    const r = await fetch('/api/venue', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    const j = await r.json();
+    if (!r.ok) {
+      showToast(venueToast, j.error || ('error: ' + r.status), false);
+    } else {
+      activeVenue = j.venue;
+      renderVenue();
+      showToast(venueToast, locked ? 'locked it in. nice.' : 'venue saved. you can still change it.', true);
+    }
+  } catch (e) {
+    showToast(venueToast, 'network hiccup — try again.', false);
+  } finally {
+    setVenueBtn.disabled = false;
+    lockVenueBtn.disabled = !pendingVenue;
+  }
+}
+
+setVenueBtn.addEventListener('click', () => postVenue(false));
+lockVenueBtn.addEventListener('click', () => postVenue(true));
+
+function renderVenue() {
+  if (!activeVenue || (!activeVenue.name && !activeVenue.address)) {
+    venueCard.classList.add('venue-empty');
+    venueCard.classList.remove('locked');
+    vName.textContent = 'awaiting steph…';
+    vAddress.textContent = "she's deciding. type in the box →";
+    vMeta.innerHTML = '';
+    metaWhere.textContent = 'steph picks ↓';
+    return;
+  }
+  venueCard.classList.remove('venue-empty');
+  venueCard.classList.toggle('locked', !!activeVenue.locked);
+  vName.textContent = activeVenue.name || activeVenue.address;
+  vAddress.textContent = activeVenue.address || '';
+  metaWhere.textContent = (activeVenue.name || activeVenue.address || '').split(',')[0];
+  const links = [];
+  if (activeVenue.lat && activeVenue.lng) {
+    links.push(`<a href="https://www.google.com/maps/search/?api=1&query=${activeVenue.lat},${activeVenue.lng}" target="_blank" rel="noopener">open in maps ↗</a>`);
+  } else if (activeVenue.address) {
+    links.push(`<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(activeVenue.address)}" target="_blank" rel="noopener">open in maps ↗</a>`);
+  }
+  vMeta.innerHTML = (activeVenue.locked ? 'locked · ' : 'pending · ') + links.join(' · ');
+}
+
+// ----- RSVP form -----
+const rsvpForm = document.getElementById('rsvpForm');
+const rsvpToast = document.getElementById('rsvpToast');
+const guestList = document.getElementById('guestList');
+const guestCount = document.getElementById('guestCount');
+let plusOne = false;
+document.querySelectorAll('.po').forEach(b => {
+  b.addEventListener('click', () => {
+    document.querySelectorAll('.po').forEach(x => x.classList.remove('on'));
+    b.classList.add('on');
+    plusOne = b.dataset.val === 'true';
+  });
+});
+rsvpForm.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const name = document.getElementById('r-name').value.trim();
+  const dietary = document.getElementById('r-diet').value.trim();
+  if (!name) { showToast(rsvpToast, 'add your name first.', false); return; }
+  document.getElementById('rsvpSubmit').disabled = true;
+  try {
+    const r = await fetch('/api/rsvp', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name, plus_one: plusOne, dietary })
+    });
+    const j = await r.json();
+    if (!r.ok) showToast(rsvpToast, j.error || ('error: ' + r.status), false);
+    else {
+      showToast(rsvpToast, "you're in. see you at steph's table.", true);
+      renderGuests(j.state?.rsvps || []);
+      rsvpForm.reset();
+      document.querySelectorAll('.po').forEach((x, i) => x.classList.toggle('on', i === 0));
+      plusOne = false;
+    }
+  } catch {
+    showToast(rsvpToast, 'network hiccup — try again.', false);
+  } finally {
+    document.getElementById('rsvpSubmit').disabled = false;
+  }
+});
+
+function renderGuests(list) {
+  list = list || [];
+  let head = list.length;
+  let tail = list.filter(g => g.plus_one).length;
+  const totalSeats = head + tail;
+  guestCount.textContent = list.length === 0
+    ? 'no rsvps yet — be first.'
+    : `${list.length} friend${list.length===1?'':'s'} · ${totalSeats} seat${totalSeats===1?'':'s'}`;
+  guestList.innerHTML = '';
+  if (!list.length) {
+    const li = document.createElement('li');
+    li.innerHTML = '<span class="empty">crickets. for now.</span>';
+    guestList.appendChild(li);
+    return;
+  }
+  list.slice().reverse().forEach(g => {
+    const li = document.createElement('li');
+    li.innerHTML = `<span class="nm">${g.name.replace(/</g,'&lt;')}</span><span class="pls">${g.plus_one ? '+1' : 'solo'}</span>${g.dietary ? `<span class="diet">↳ ${g.dietary.replace(/</g,'&lt;')}</span>` : ''}`;
+    guestList.appendChild(li);
+  });
+}
+
+// ----- bootstrap state -----
+async function bootstrap() {
+  try {
+    const r = await fetch('/api/state', { cache: 'no-store' });
+    if (!r.ok) throw 0;
+    const s = await r.json();
+    activeVenue = s.venue;
+    renderVenue();
+    renderGuests(s.rsvps || []);
+  } catch {
+    renderVenue();
+    renderGuests([]);
+  }
+}
+bootstrap();
+</script>
+</body>
+</html>
